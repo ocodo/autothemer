@@ -50,6 +50,7 @@
 (require 'lisp-mnt)
 (require 'color)
 (require 'subr-x)
+(require 'json)
 
 (cl-defstruct
     autothemer--color
